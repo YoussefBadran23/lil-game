@@ -1,15 +1,30 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>لعبة المصالحة</title>
+    <title>The Focus Manager</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>لعبة المصالحة</h1>
-    <p>استخدم الأسهم للحركة والقفز للوصول إلى فُلّة!</p>
-    <canvas id="gameCanvas" width="800" height="400"></canvas>
+    <div id="game-wrapper">
+        <h1>The Focus Manager</h1>
+        <div id="stats-container">
+            <span>Score: <span id="score">0</span></span>
+            <div id="connection-meter-container">
+                <span>Connection</span>
+                <div id="connection-meter">
+                    <div id="connection-level"></div>
+                </div>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+        <div id="message-box"></div>
+        <p class="controls">Use Left/Right arrow keys to move the catcher.</p>
+    </div>
     <script src="game.js"></script>
 </body>
 </html>
